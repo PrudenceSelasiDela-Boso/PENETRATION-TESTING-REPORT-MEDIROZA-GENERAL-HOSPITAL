@@ -137,8 +137,9 @@ This difference revealed that the `admin` account existed on the system.
 The application therefore disclosed information about valid user accounts through its login error messages.
 
 **Evidence:**
-
-
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/3%20user%20not%20found.png)
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/4%20user%20as%20admin.png)
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/5%20incorrect%20password.png)
 
 **Impact:**
 
@@ -167,18 +168,7 @@ Further testing confirmed that the login authentication mechanism could be bypas
 The successful bypass granted access to the patient portal without valid login credentials. Once inside, three patient lab reports were visible and available for download.
 
 **Evidence:**
-
-**1. SQL Injection Error**
-
-
-
-**2. Successful Authentication Bypass**
-
-
-
-**3. Patient Portal Access**
-
-
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/7%20by%20pass%20login.png)
 
 **Impact:**
 
@@ -206,18 +196,7 @@ Although the files were password-protected, they could still be retrieved from t
 This demonstrated that the application did not adequately prevent unauthorized users from accessing confidential patient documents.
 
 **Evidence:**
-
-**1. Patient Reports Listed in the Portal**
-
-
-
-**2. Downloaded PDF Files**
-
-
-
-**3. Password-Protected PDF**
-
-
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/8%20login%20successful.png)
 
 **Impact:**
 
@@ -250,25 +229,9 @@ The initial wordlist did not recover the password for the third report. A larger
 The recovered passwords allowed the encrypted PDF files to be decrypted using qpdf.
 
 **Evidence:**
-
-**1. PDF Hash Generation**
-
-
-
-**2. Password Recovery for the First Reports**
-
-
-
-**3. JTR Wordlist Used for the Third Report**
-
-
-
-**4. Successful Recovery of the Third Report's Password**
-
-
-
-**5. PDF Decryption**
-
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/10%20pdf%201%20password.png)
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/12%20pdf%202%20password.png)
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/14%20pdf%203%20password.png)
 
 
 **Impact:**
@@ -302,7 +265,7 @@ This information provided an important clue about a potentially forgotten backup
 The discovery demonstrated how information embedded in documents can unintentionally reveal internal system details.
 
 **Evidence:**
-
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/16%20%20exiftool.png)
 
 
 **Impact:**
@@ -338,11 +301,10 @@ The presence of this file in a publicly accessible directory exposed information
 **Evidence:**
 
 **1. Directory Discovered During Reconnaissance**
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/1%20robots.txt%20disallowed.png)
 
-
-
-**2. Exposed Old Directory**
-
+**2. The /old directory contained a .sql file, a database backup in raw text format containing the SQL commands used to recreate tables and insert data.**
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/17%20open%20backup%20file.png)
 
 
 **Impact:**
@@ -383,17 +345,7 @@ Further examination of the database revealed a connection between the PDF metada
 The author identified in the PDF metadata matched an individual in the staff database who was listed as the IT Systems Administrator. This connection helped establish the relationship between the metadata clue and the exposed backup.
 
 **Evidence:**
-
-**1. Exposed SQL Backup File**
-
-
-
-**2. SQL Database Contents**
-
-
-
-**3. Database Records and Metadata Investigation**
-
+![alt text](
 
 
 **Impact:**
