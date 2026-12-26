@@ -345,7 +345,7 @@ Further examination of the database revealed a connection between the PDF metada
 The author identified in the PDF metadata matched an individual in the staff database who was listed as the IT Systems Administrator. This connection helped establish the relationship between the metadata clue and the exposed backup.
 
 **Evidence:**
-![alt text](
+![alt text](https://github.com/PrudenceSelasiDela-Boso/PENETRATION-TESTING-REPORT-MEDIROZA-GENERAL-HOSPITAL/blob/main/18%20mediroza-old-sql-opened.png)
 
 
 **Impact:**
